@@ -13,7 +13,7 @@
     edad
     <input type="number" name="edad">
 
-    <input type="submit" name="Enviar">
+    <input type="submit" value="Enviar">
 </form>
    
 </body>
